@@ -9,6 +9,12 @@ A minimal, working deployment of the Elastic Stack (Elasticsearch, Logstash, Kib
 
 ## Deployment
 
+0. Apply crds and operators
+```bash
+kubectl create -f https://download.elastic.co/downloads/eck/2.2.0/crds.yaml
+kubectl apply -f https://download.elastic.co/downloads/eck/2.2.0/operator.yaml
+```
+
 1. **Apply manifests**  
    Deploy the namespace and all Elastic Stack components:
 ```bash
